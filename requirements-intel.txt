@@ -1,0 +1,5 @@
+-r requirements.txt
+# Intel macOS has no newer PyTorch wheels. Keep NumPy compatible with PyTorch 2.2.
+torch==2.2.2
+torchvision==0.17.2
+numpy<2
